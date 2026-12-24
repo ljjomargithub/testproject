@@ -19,9 +19,9 @@ jobs:
       - name: Deploy to Hostinger
         uses: SamKirkland/FTP-Deploy-Action@v4.3.6
         with:
-          server: ${{ FTPSECRET.FTP_SERVER }}
-          username: ${{ FTPSECRET.FTP_USERNAME }}
-          password: ${{ FTPSECRET.FTP_PASSWORD }}
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftp
           port: ${{ secrets.FTP_PORT }}
           local-dir: ./
